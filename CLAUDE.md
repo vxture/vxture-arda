@@ -1,3 +1,12 @@
+## Design system version policy - owner instruction 2026-12-01
+
+- Package: `@vxture/design-system`; approved exact version: `2.0.0`.
+- Keep the application manifest and pnpm lockfile importer pinned to this exact version.
+- Do not use caret, tilde, wildcard, latest, workspace substitution, or a floating Git reference for this package.
+- Upgrade DS only after an explicit user instruction authorizing a DS upgrade; routine feature work, dependency maintenance, security sweeps and automated update proposals do not authorize an upgrade.
+- Do not align this product with another product's DS version without that explicit instruction.
+- Dependabot must continue to ignore DS updates. On an explicitly authorized upgrade, update the exact manifest and lockfile together and run the relevant compatibility checks.
+
 # Arda Repository Standards
 
 ## Current owner scope - 2026-11-24
