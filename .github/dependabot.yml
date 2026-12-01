@@ -15,6 +15,8 @@ updates:
     ignore:
       # @vxture/* moves on its own release cadence from a different repo -
       # bump it deliberately, not via an automated PR.
+      # Owner instruction: DS upgrades require an explicit user request.
+      - dependency-name: '@vxture/design-system'
       - dependency-name: '@vxture/*'
       # TypeScript majors (e.g. 5 -> 7, the native/Go compiler rewrite) are a
       # deliberate migration, not routine maintenance: TS 7 stops resolving

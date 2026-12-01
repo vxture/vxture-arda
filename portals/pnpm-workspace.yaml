@@ -12,6 +12,7 @@ nodeLinker: hoisted
 # Security pins (moved from package.json "pnpm.overrides" - pnpm 11 reads
 # these settings from this file only).
 overrides:
+  "cross-spawn@>=7.0.0 <7.1.0": "7.1.0"
   sharp: "^0.35.5"
   baseline-browser-mapping: "^2.11.0"
   deepmerge-ts: "^8.0.0"
